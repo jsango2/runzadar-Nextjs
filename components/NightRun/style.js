@@ -1,74 +1,70 @@
 import styled from "styled-components";
 
-import heroPhoto from "../../images/hero.png";
+import {
+  Card as BaseCard,
+  Description as BaseDescription,
+  Details as BaseDetails,
+  Route,
+  Photo,
+  RegisterLink as BaseRegisterLink,
+} from "../XmasRun/style";
 
-// import { HeroWrap } from "./style.js"
+export {
+  Section,
+  Content,
+  Eyebrow,
+  Title,
+  Actions,
+} from "../XmasRun/style";
 
-export const HeroWrap = styled.div`
-  position: relative;
-  width: 100%;
+export const Card = styled(BaseCard)`
+  background: linear-gradient(135deg, #183c57, #202638);
+`;
+
+export const Description = styled(BaseDescription)`
+  color: #e0eaf3;
+`;
+
+export const Details = styled(BaseDetails)`
+  dt {
+    color: #b8cfe0;
+  }
+`;
+
+export const Distances = styled(Route)`
+  color: #e0eaf3;
+`;
+
+export const RegisterLink = styled(BaseRegisterLink)`
+  gap: 12px;
+`;
+
+export const Media = styled(Photo)`
   display: flex;
   align-items: center;
   justify-content: center;
-  overflow: hidden;
-  @media only screen and (max-width: 600px) {
-    /* padding-left: 38px; */
-  }
-`;
-export const Overlay = styled.div`
-  position: absolute;
-  height: 292px;
-  width: 100%;
-  bottom: -5px;
-  /* Gradient skroz plavi */
-  z-index: 1;
-  background: linear-gradient(180deg, #0f162b 18.24%, rgba(15, 21, 43, 0) 100%);
-  transform: rotate(-180deg);
-`;
-export const Text = styled.div`
-  width: 90%;
+  background: #0f162b;
+  isolation: isolate;
 
-  margin: 100px 0 40px 0;
-  font-weight: 500;
-  font-size: 21px;
-  line-height: 120%;
-  z-index: 2;
-  @media only screen and (max-width: 750px) {
-    font-size: 18px;
-  }
-  @media only screen and (max-width: 600px) {
-    font-size: 16px;
+  video {
+    position: absolute;
+    inset: 0;
     width: 100%;
+    height: 100%;
+    object-fit: cover;
   }
-`;
-export const WrapLogoText = styled.div`
-  position: absolute;
-  width: 70%;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
 
-  @media only screen and (max-width: 600px) {
-    flex-direction: column;
-    height: 600px;
-  }
-  @media only screen and (max-width: 420px) {
-    width: 80%;
+  &::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(15, 22, 43, 0.45);
   }
 `;
-export const WrapImage = styled.div`
+
+export const Logo = styled.div`
   position: relative;
-  width: 300px;
-  height: 300px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-
-  @media only screen and (max-width: 600px) {
-    flex-direction: column;
-    height: 600px;
-  }
-  @media only screen and (max-width: 420px) {
-    width: 80%;
-  }
+  z-index: 1;
+  width: min(80%, 300px);
+  height: 260px;
 `;

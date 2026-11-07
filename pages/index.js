@@ -16,6 +16,7 @@ import Blast from "../components/blast/blast";
 // import Utrke from "../components/utrke/parallax";
 import BlogFront from "../components/blog/blogFront";
 import NightRun from "../components/NightRun/nightrun";
+import XmasRun from "../components/XmasRun/xmasrun";
 import { getAllPostsForHome } from "../lib/api";
 import Partneri from "../components/partneri/partneri";
 
@@ -65,6 +66,7 @@ export default function IndexPage({ allPosts, preview }) {
         <Blast />
         {/* <Ponosni />
         <Utrke /> */}
+        <XmasRun />
         <NightRun />
         <Partneri />
         <BlogFront posts={edges} />
