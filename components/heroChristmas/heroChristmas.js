@@ -4,7 +4,6 @@ import {
   HeroTitle,
   HeroTitle2,
   HeroWrap,
-  Veza,
   ButtonWrap,
   SubTitle,
   Overlay,
@@ -31,25 +30,26 @@ const HeroChristmas = () => {
       <SubTitle>Humanitarna božićna utrka</SubTitle>
       <HeroTitle2>27.12.2026., Nedjelja, 15:30h</HeroTitle2>
       <Image src="/xmas2019.png" layout="fill" objectFit="cover" />
-      {/* <Veza href="https://www.traceysport.com/eventCalendar/eventDetails/registerToRace?eventId=2873&isFinishedEvent=false&raceId=8161"> */}
       <ButtonWrap
+        as="a"
+        href="https://www.traceysport.com/eventCalendar/eventDetails/3193-zadar-christmas-run-2026/registerToRace?eventId=3193&raceId=9110"
         style={{
           position: "relative",
           zIndex: "10",
           cursor: "pointer",
           display: "flex",
           justifyContent: "center",
+          textDecoration: "none",
         }}
       >
         <Button
-          title="Uskoro otvaramo prijave"
+          title="Prijavi se"
           width="300"
           height="51"
           fontWeight="700"
           colorText="black"
         />
       </ButtonWrap>
-      {/* </Veza> */}
     </HeroWrap>
   );
 };
