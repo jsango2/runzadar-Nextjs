@@ -50,7 +50,7 @@ const InfoXmas = () => {
           <b>Vremenski limit:</b> 45 minuta‍
         </Segment>{" "}
         <Segment>
-          <b>Prijava:</b> Do 25.12.2025.‍
+          <b>Prijava:</b> Do 25.12.2026.‍
         </Segment>{" "}
         <Segment>
           <b>Podjela startnih paketa:</b> Na dan utrke od 12h-15.00h‍
