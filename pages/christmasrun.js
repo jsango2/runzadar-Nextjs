@@ -28,7 +28,7 @@ export default function IndexPage({ allPosts, preview }) {
       <Layout hasButtonSignUp={false}>
         <Head>
           <title>Škola trčanja Zadar</title>
-          <meta property="og:title" content="Christmas Run 2025" key="title" />
+          <meta property="og:title" content="Christmas Run 2026" key="title" />
           <link
             rel="canonical"
             href="https://www.runzadar.com/christmasrun"

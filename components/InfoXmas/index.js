@@ -28,7 +28,7 @@ const InfoXmas = () => {
           zajednica zadarske županije
         </Segment>
         <Segment>
-          <b>Vrijeme održavanja:</b> 27.12. 2026. u 15.30 h (subota)‍
+          <b>Vrijeme održavanja:</b> 27.12. 2026. u 15.30 h (nedjelja)‍
         </Segment>
         <Segment>
           <b>Duljina:</b> 5 km‍
